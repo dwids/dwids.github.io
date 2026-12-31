@@ -9,18 +9,20 @@ draft: false
 
 # Daylesford and Castlemaine tips
 
-> Some quick tips on visiting this lovely area in Central Victoria. This is a living document and will be updated as I think of things. Last updated 2027-01-01 10:05
+> Some quick tips on visiting this lovely area in Central Victoria. This is a living document and will be updated as I think of things. Last updated 2027-01-01 10:25
 
 ![alt text|300](https://i.pinimg.com/736x/ae/69/9f/ae699f56ac8891923c3ab3f9faed75c1.jpg)
 
 
 ## On the way up
 
-Maybe go up via the Calder Highway.  And have a look at:
+Maybe go up via the Calder Freeway and have a look at:
 
 1) The summit area of Mt Macedon (cafe right there at the top), then
 
-2) Malmsbury Bakery (coffee and snacks), can sit outside in lovely shaded area.
+2) Hanging Rock  Have to pay to see close up and do fun walk to summit. Take care with kids at top.
+
+3) Malmsbury Bakery (coffee and snacks), can sit outside in lovely shaded area.
 
 Can then cut over from Malmsbury to either Castlemaine or Daylesford
 
