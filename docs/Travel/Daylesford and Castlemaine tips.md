@@ -36,11 +36,21 @@ Walk left along the lake shore, past the old pool and toilets, over the little d
 
 ## Castlemaine
 
-### Castlemaine Art Museum
+#### Tourist Information Centre
+In the main street. Great source of information.
+
+### Gold rush history
+
+#### Castlemaine Art Museum
 > Free, but check opening days!
 
 Great Art Gallery upstairs and local Museum downstairs. The Victorian Gold Rush (1850+) is vital to the history of the State. This area was key and the Museum covers that.
 
+#### Garfield Waterwheel
+The foundations of a huge gold rush era waterwheel. A short drive from down. As at Tourist Info Centre for map. It not far from...
+
+#### Euerka Mine site
+A short dirt road, not far from Garfield Waterwheel.  Gold rush relics in the bush. Ask at Info Centre, they may have brochures for the numbered pegs. If not take photo of the new huge, board at the site. More for adults.
 
 
 
