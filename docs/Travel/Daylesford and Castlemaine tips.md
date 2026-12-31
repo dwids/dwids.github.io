@@ -26,13 +26,16 @@ Can then cut over from Malmsbury to either Castlemaine or Daylesford
 
 ## Daylesford
 
-### Wombat Hill tower
+### General
+#### Wombat Hill tower
 Drive to summit just out of town. Some nice views from the top of the very old tower. Take care on the old curving steps. 
 
-### The Lake
+#### The Lake
 Set sat nav to "Leggatt St Wine Bar" (Legatt st) which is actually on the lake near the boat hire place. 
 Walk left along the lake shore, past the old pool and toilets, over the little dam wall (bridge) and down the hill to the (just updated) Central Springs area. Back to car same way
 
+### If Hot
+You can have a **swim in the Lake** (near the old pool, above) or the **Daylesford Olympic Swimming Pool**. Slip, slop, slap!
 
 ## Castlemaine
 
@@ -49,12 +52,33 @@ Great Art Gallery upstairs and local Museum downstairs. The Victorian Gold Rush 
 #### Garfield Waterwheel
 The foundations of a huge gold rush era waterwheel. A short drive from down. As at Tourist Info Centre for map. It not far from...
 
-#### Euerka Mine site
-A short dirt road, not far from Garfield Waterwheel.  Gold rush relics in the bush. Ask at Info Centre, they may have brochures for the numbered pegs. If not take photo of the new huge, board at the site. More for adults.
+#### Eureka Mine site
+A short dirt road, not far from Garfield Waterwheel.  Gold rush relics in the bush.  Look but don't touch!  Ask at Info Centre, they may have brochures for the numbered pegs. If not take photo of the new huge, info board at the site. More for adults.
+
+### If Hot
+
+#### Theatre Royal (Cinema)
+Check out what films are showing
+
+#### Castlemaine Swimming Pool
+
+Slip slop slap, please.
+
+
+### Books
+
+#### Stonemans Books 
+In town, near the cinema
+
+#### Book Heaven
+Short drive out of the town, a whole old house FULL of secondhand books!
 
 
 
 
+## Maldon  (bonus!)
+> Must see. The whole town is 'preserved', snap frozen in time.  Not far from Castlemaine. Nice drive.
 
-
+* Town per se. Walk around it.
+* Then drive up to the Mount Tarrengower Lookout
 
