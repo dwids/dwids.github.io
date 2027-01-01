@@ -28,8 +28,8 @@ This site is a collection of posts spanning two decades, [[my-first-digital-inte
 🔥[[The Easybeats and their impact]]
 
 ## 10 Most Recent Posts
+
 List: [[Recent.base]]
-- [Welcome to SiC Blog](index.md)
 - [Daylesford and Castlemaine tips](<Travel/Daylesford and Castlemaine tips.md>)
 - [Family History - Trivia and Dates](General/family-history-trivia-and-dates-2.md)
 - [Bring on the empty Spinners](<Pondering/Bring on the empty Spinners.md>)
@@ -37,8 +37,9 @@ List: [[Recent.base]]
 - [George Hudson as an Adult](<Pondering/George Hudson as Adult - The Mysteries.md>)
 - [Travel Tips - Victoria](Travel/Travel_Victoria.md)
 - [Travel Tips - Melbourne](Travel/Travel_Melbourne.md)
-- [Melbourne - GOR loop.pdf\]](<Melbourne - GOR loop.pdf].md>)
-- [Test of Local Image](Local_image_test.md)
+- [ANZAC Day: Golden Wisps of Pale Men (2004)](Creative/anzac-day-golden-wisps-of-pale-men.md)
+- [Trove Search Strategies (inc for Family History Research)](<Techtips/Trove Search Strategies.md>)
+- [A bit more on - Cricket](<Untagged/A bit more on - Cricket.md>)
 
 ## Some Fave Pieces
 
