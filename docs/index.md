@@ -29,7 +29,7 @@ This site is a collection of posts spanning two decades, [[my-first-digital-inte
 
 ## 10 Most Recent Posts
 
-List: [[Recent.base]]
+<!-- List: [[Recent.base]] -->
 - [Daylesford and Castlemaine tips](<Travel/Daylesford and Castlemaine tips.md>)
 - [Family History - Trivia and Dates](General/family-history-trivia-and-dates-2.md)
 - [Bring on the empty Spinners](<Pondering/Bring on the empty Spinners.md>)
@@ -40,6 +40,8 @@ List: [[Recent.base]]
 - [ANZAC Day: Golden Wisps of Pale Men (2004)](Creative/anzac-day-golden-wisps-of-pale-men.md)
 - [Trove Search Strategies (inc for Family History Research)](<Techtips/Trove Search Strategies.md>)
 - [A bit more on - Cricket](<Untagged/A bit more on - Cricket.md>)
+<!-- :List -->
+
 
 ## Some Fave Pieces
 
