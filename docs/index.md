@@ -16,6 +16,7 @@ So, who am I and how did I get here? Well have a peek at:
 This site is a collection of posts spanning two decades, [[my-first-digital-internet-fingerprints|from my early internet days]] (c. May 13 1994 and using dial up) to current musings.  It should be nice and fast too, for the interested tech-heads see [[#Site Technology - why is it so fast?]] (below)
 
 ## New and Hot ♨️
+
 🔥[[Daylesford and Castlemaine tips]]
 
 🔥[[myEbooks|Some free Australian ebooks I have created]]
@@ -25,6 +26,19 @@ This site is a collection of posts spanning two decades, [[my-first-digital-inte
 🔥[[Norman Lindsay - Ummmm|Norman Lindsay and April Fooling me]]
 
 🔥[[The Easybeats and their impact]]
+
+## 10 Most Recent Posts
+List: [[Recent.base]]
+- [Welcome to SiC Blog](index.md)
+- [Daylesford and Castlemaine tips](<Travel/Daylesford and Castlemaine tips.md>)
+- [Family History - Trivia and Dates](General/family-history-trivia-and-dates-2.md)
+- [Bring on the empty Spinners](<Pondering/Bring on the empty Spinners.md>)
+- [George Hudson - Quick Questions](<Pondering/George Hudson.md>)
+- [George Hudson as an Adult](<Pondering/George Hudson as Adult - The Mysteries.md>)
+- [Travel Tips - Victoria](Travel/Travel_Victoria.md)
+- [Travel Tips - Melbourne](Travel/Travel_Melbourne.md)
+- [Melbourne - GOR loop.pdf\]](<Melbourne - GOR loop.pdf].md>)
+- [Test of Local Image](Local_image_test.md)
 
 ## Some Fave Pieces
 
