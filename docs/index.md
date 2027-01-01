@@ -13,19 +13,7 @@ So, who am I and how did I get here? Well have a peek at:
 > [!info] [[About Me]]
 
 
-This site is a collection of posts spanning two decades, [[my-first-digital-internet-fingerprints|from my early internet days]] (c. May 13 1994 and using dial up) to current musings.  It should be nice and fast too, for the interested tech-heads see [[#Site Technology - why is it so fast?]] (below)
-
-## New and Hot ♨️
-
-🔥[[Daylesford and Castlemaine tips]]
-
-🔥[[myEbooks|Some free Australian ebooks I have created]]
-
-🔥[[City of Melbourne 3D]]
-
-🔥[[Norman Lindsay - Ummmm|Norman Lindsay and April Fooling me]]
-
-🔥[[The Easybeats and their impact]]
+This site is a collection of new items, plus an archive of old posts spanning three decades, [[my-first-digital-internet-fingerprints|from my early internet days]] (c. May 13 1994 and using dial up).  It should be nice and fast too; for the interested tech-heads see [[#Site Technology - why is it so fast?]] (below)
 
 ## 10 Most Recent Posts
 
@@ -42,6 +30,15 @@ This site is a collection of posts spanning two decades, [[my-first-digital-inte
 - [A bit more on - Cricket](<Untagged/A bit more on - Cricket.md>)
 <!-- :List -->
 
+##  Hot ♨️
+
+🔥[[myEbooks|Some free Australian ebooks I have created]]
+
+🔥[[City of Melbourne 3D]]
+
+🔥[[Norman Lindsay - Ummmm|Norman Lindsay and April Fooling me]]
+
+🔥[[The Easybeats and their impact]]
 
 ## Some Fave Pieces
 
